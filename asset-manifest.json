@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/spotifypirate/static/css/main.33d967bc.css",
+    "main.js": "/spotifypirate/static/js/main.93b07dfc.js",
+    "static/js/453.ace5b1f6.chunk.js": "/spotifypirate/static/js/453.ace5b1f6.chunk.js",
+    "index.html": "/spotifypirate/index.html",
+    "main.33d967bc.css.map": "/spotifypirate/static/css/main.33d967bc.css.map",
+    "main.93b07dfc.js.map": "/spotifypirate/static/js/main.93b07dfc.js.map",
+    "453.ace5b1f6.chunk.js.map": "/spotifypirate/static/js/453.ace5b1f6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.33d967bc.css",
+    "static/js/main.93b07dfc.js"
+  ]
+}
